@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مثال CSS Position</title>
+  <style>
+    body {
+      height: 1500px; /* لتفعيل التمرير */
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Static */
+    .box-static {
+      background: lightgray;
+      width: 150px;
+      height: 100px;
+      margin-bottom: 20px;
+    }
+
+    /* Relative */
+    .box-relative {
+      position: relative;
+      top: 20px;
+      left: 20px;
+      background: lightgreen;
+      width: 150px;
+      height: 100px;
+      margin-bottom: 20px;
+    }
+
+    /* Absolute */
+    .box-absolute {
+      position: absolute;
+      top: 300px;
+      left: 50px;
+      background: lightblue;
+      width: 150px;
+      height: 100px;
+    }
+
+    /* Fixed */
+    .box-fixed {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: pink;
+      width: 150px;
+      height: 100px;
+    }
+
+    /* Sticky */
+    .box-sticky {
+      position: sticky;
+      top: 0;
+      background: orange;
+      width: 150px;
+      height: 100px;
+      margin-top: 400px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Static</h2>
+  <div class="box-static">Static</div>
+
+  <h2>Relative</h2>
+  <div class="box-relative">Relative</div>
+
+  <h2>Absolute</h2>
+  <div class="box-absolute">Absolute</div>
+
+  <h2>Fixed</h2>
+  <div class="box-fixed">Fixed</div>
+
+  <h2>Sticky</h2>
+  <div class="box-sticky">Sticky</div>
+
+  <p>قم بالتمرير لأسفل لمشاهدة الفرق بين العناصر.</p>
+
+</body>
+</html>

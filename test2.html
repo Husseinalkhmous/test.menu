@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مثال على max-width</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+     
+      margin: auto;
+      border: 2px solid #ccc;
+      padding: 10px;
+    }
+
+    img {
+        max-width: 100%;
+       /* الصورة لن تتجاوز عرض الحاوية */
+      height: auto;    /* تحافظ على التناسب */
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>صورة متجاوبة باستخدام max-width</h2>
+    <img src="img/caeser.jpg" alt="صورة مثال">
+    <p>جرب تصغير أو تكبير نافذة المتصفح وستلاحظ أن الصورة تنكمش وتتكيف مع الحاوية.</p>
+  </div>
+</body>
+</html>
